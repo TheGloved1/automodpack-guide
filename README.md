@@ -1,14 +1,14 @@
 # AutoModpack setup guide for Fabric servers
 
-AutoModpack lets players download the mods and files used by your server when
-they first join. It also keeps their copy updated when you change the pack.
+AutoModpack lets players download the mods and files used by a server when they
+first join. It also keeps their copy updated when the pack changes.
 
-This guide assumes that you already have a working **Fabric server** and know
-how to start and stop it.
+This guide assumes a working **Fabric server** and familiarity with starting
+and stopping it.
 
-## Before you start
+## Before setup
 
-You need:
+Prerequisites:
 
 - A Java Edition Minecraft Fabric server.
 - The same Minecraft version and Fabric Loader version on the server and on
@@ -19,8 +19,8 @@ You need:
   [CurseForge](https://www.curseforge.com/minecraft/mc-mods/automodpack), or
   the [official GitHub releases](https://github.com/Skidamek/AutoModpack/releases).
 
-Only use AutoModpack with servers you trust. The server can send executable
-files, including mod `.jar` files, to a player's computer.
+AutoModpack should only be used with trusted servers. A server can send
+executable files, including mod `.jar` files, to a player's computer.
 
 ## 1. Install AutoModpack on the server
 
@@ -32,8 +32,8 @@ files, including mod `.jar` files, to a player's computer.
 On its first start, AutoModpack creates its files and publishes an initial
 modpack. It normally includes the server's `mods` folder automatically.
 
-If the server stops with a loader or dependency error, check that you
-downloaded the Fabric version for the same Minecraft version as the server.
+If the server stops with a loader or dependency error, verify that the Fabric
+version matches the server's Minecraft version.
 
 ## 2. Install AutoModpack on the client
 
@@ -109,8 +109,8 @@ players.
 
 AutoModpack creates a server configuration inside the `automodpack` folder on
 first start. Depending on the AutoModpack release, the file is named
-`server.toml` or `server.conf`; edit the file that your installation created
-and keep its existing syntax.
+`server.toml` or `server.conf`; edit the file created by the installation and
+keep its existing syntax.
 
 After changing settings, run:
 
@@ -118,8 +118,8 @@ After changing settings, run:
 /automodpack config reload
 ```
 
-Restart the server instead if you prefer. If you change a `[network]` setting,
-also run:
+A server restart also applies configuration changes. After changing a
+`[network]` setting, also run:
 
 ```text
 /automodpack host restart
